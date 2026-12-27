@@ -1,4 +1,4 @@
-# Dovudkhon Asrorxonov
+# Dovudkhon Asrorkhonov
 
 **Full-stack developer · Independent builder · Developer tooling**
 
